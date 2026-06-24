@@ -28,9 +28,6 @@ public class BfhlResponseDto {
     @JsonProperty("special_characters")
     private List<String> specialCharacters;
 
-    @JsonProperty("sepcial_characters")
-    private List<String> sepcialCharacters;
-
     @JsonProperty("sum")
     private String sum;
 
@@ -102,15 +99,6 @@ public class BfhlResponseDto {
 
     public void setSpecialCharacters(List<String> specialCharacters) {
         this.specialCharacters = specialCharacters;
-        this.sepcialCharacters = specialCharacters; // keep them identical
-    }
-
-    public List<String> getSepcialCharacters() {
-        return sepcialCharacters;
-    }
-
-    public void setSepcialCharacters(List<String> sepcialCharacters) {
-        this.sepcialCharacters = sepcialCharacters;
     }
 
     public String getSum() {
